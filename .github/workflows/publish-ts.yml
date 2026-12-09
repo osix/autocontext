@@ -80,7 +80,7 @@ jobs:
       - name: Build package
         run: npm run build
       - name: Generate CycloneDX SBOM
-        run: npm sbom --omit=dev --sbom-format cyclonedx > autoctx.cdx.json
+        run: npm sbom --omit=dev --sbom-format cyclonedx > ya-autocontext.cdx.json
       - name: Pack immutable publish artifact
         run: npm pack --ignore-scripts
       - name: Upload package and SBOM
@@ -89,7 +89,7 @@ jobs:
           name: ts-package
           path: |
             ts/*.tgz
-            ts/autoctx.cdx.json
+            ts/ya-autocontext.cdx.json
           retention-days: 7
 
   publish-npm:

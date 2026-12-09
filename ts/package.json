@@ -1,7 +1,7 @@
 {
-  "name": "autoctx",
-  "version": "0.19.1",
-  "description": "autocontext — always-on agent evaluation harness",
+  "name": "ya-autocontext",
+  "version": "0.13.0",
+  "description": "autocontext — always-on agent evaluation harness (yet another fork)",
   "type": "module",
   "main": "dist/index.js",
   "types": "dist/index.d.ts",
@@ -192,11 +192,11 @@
   "license": "Apache-2.0",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/greyhaven-ai/autocontext.git"
+    "url": "git+https://github.com/osix/ya-autocontext.git"
   },
-  "homepage": "https://github.com/greyhaven-ai/autocontext/tree/main/ts",
+  "homepage": "https://github.com/osix/ya-autocontext/tree/main/ts",
   "bugs": {
-    "url": "https://github.com/greyhaven-ai/autocontext/issues"
+    "url": "https://github.com/osix/ya-autocontext/issues"
   },
   "publishConfig": {
     "access": "public"

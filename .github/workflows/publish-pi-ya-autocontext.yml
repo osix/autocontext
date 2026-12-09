@@ -1,4 +1,4 @@
-name: publish-pi-autocontext
+name: publish-pi-ya-autocontext
 
 on:
   push:
@@ -7,7 +7,7 @@ on:
   workflow_dispatch:
 
 concurrency:
-  group: publish-pi-autocontext-${{ github.ref }}
+  group: publish-pi-ya-autocontext-${{ github.ref }}
   cancel-in-progress: false
 
 permissions:
@@ -71,7 +71,7 @@ jobs:
         env:
           # Pi must consume the core package released from this repository first.
           # Its transitive dependencies remain subject to the seven-day policy.
-          NPM_CONFIG_MIN_RELEASE_AGE_EXCLUDE: "autoctx"
+          NPM_CONFIG_MIN_RELEASE_AGE_EXCLUDE: "ya-autocontext"
         run: npm ci --ignore-scripts
       - name: Audit production lock
         run: npm audit --omit=dev --audit-level=moderate
@@ -84,7 +84,7 @@ jobs:
       - name: Build package
         run: npm run build
       - name: Generate CycloneDX SBOM
-        run: npm sbom --omit=dev --sbom-format cyclonedx > pi-autocontext.cdx.json
+        run: npm sbom --omit=dev --sbom-format cyclonedx > pi-ya-autocontext.cdx.json
       - name: Pack immutable publish artifact
         run: npm pack --ignore-scripts
       - name: Upload package and SBOM
@@ -93,13 +93,13 @@ jobs:
           name: pi-package
           path: |
             pi/*.tgz
-            pi/pi-autocontext.cdx.json
+            pi/pi-ya-autocontext.cdx.json
           retention-days: 7
 
   publish-npm:
     needs: build-npm
     runs-on: ubuntu-latest
-    environment: publish-pi-autocontext
+    environment: publish-pi-ya-autocontext
     permissions:
       contents: read
       id-token: write
