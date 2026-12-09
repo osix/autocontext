@@ -1,7 +1,7 @@
 {
-  "name": "autoctx",
+  "name": "ya-autocontext",
   "version": "0.19.1",
-  "description": "autocontext — always-on agent evaluation harness",
+  "description": "autocontext — always-on agent evaluation harness (yet another fork)",
   "type": "module",
   "main": "dist/index.js",
   "types": "dist/index.d.ts",

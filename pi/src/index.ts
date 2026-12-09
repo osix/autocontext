@@ -4,8 +4,8 @@
  * Registers autocontext tools, commands, and event handlers
  * inside the Pi coding agent environment.
  *
- * Tool execute() handlers use dynamic import("autoctx") at invocation time
- * so the extension loads instantly without requiring autoctx at registration.
+ * Tool execute() handlers use dynamic import("ya-autocontext") at invocation time
+ * so the extension loads instantly without requiring ya-autocontext at registration.
  * Pi loads extensions via jiti, which handles TypeScript natively.
  */
 
@@ -60,7 +60,7 @@ function throwIfAborted(signal?: AbortSignal): void {
 type AutoctxModule = any;
 
 async function loadAutoctx(): Promise<AutoctxModule> {
-  return await import("autoctx");
+  return await import("ya-autocontext");
 }
 
 function resolveProvider(ac: AutoctxModule) {

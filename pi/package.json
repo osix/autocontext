@@ -1,7 +1,13 @@
 {
-  "name": "pi-autocontext",
+  "name": "pi-ya-autocontext",
   "version": "0.12.0",
-  "description": "autocontext extension for Pi coding agent — iterative strategy generation, LLM judging, and evaluation tools",
+  "description": "autocontext extension for Pi coding agent — yet another fork of autocontext",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/osix/ya-autocontext",
+    "directory": "pi"
+  },
+  "homepage": "https://github.com/osix/ya-autocontext/tree/main/pi",
   "type": "module",
   "keywords": [
     "pi-package",
@@ -14,12 +20,6 @@
     "judging"
   ],
   "license": "MIT",
-  "repository": {
-    "type": "git",
-    "url": "https://github.com/greyhaven-ai/autocontext",
-    "directory": "pi"
-  },
-  "homepage": "https://github.com/greyhaven-ai/autocontext/tree/main/pi",
   "peerDependencies": {
     "@earendil-works/pi-ai": "*",
     "@earendil-works/pi-coding-agent": "*",
@@ -27,7 +27,7 @@
     "typebox": "*"
   },
   "dependencies": {
-    "autoctx": "^0.19.1"
+    "ya-autocontext": "^0.19.1"
   },
   "allowScripts": {
     "better-sqlite3@11.10.0": true,
