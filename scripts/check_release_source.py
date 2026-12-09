@@ -19,7 +19,7 @@ import urllib.request
 from collections.abc import Callable
 from typing import Any
 
-REPOSITORY = "greyhaven-ai/autocontext"
+REPOSITORY = "osix/autocontext"
 API_ROOT = f"https://api.github.com/repos/{REPOSITORY}"
 ACTIONS_APP_ID = 15368
 REQUIRED_JOBS = ("lint", "test", "smoke", "dependency-security", "ts-lint", "ts-test")
