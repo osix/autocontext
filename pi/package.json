@@ -1,6 +1,6 @@
 {
   "name": "pi-ya-autocontext",
-  "version": "0.12.0",
+  "version": "0.13.0",
   "description": "autocontext extension for Pi coding agent — yet another fork of autocontext",
   "repository": {
     "type": "git",
@@ -27,7 +27,7 @@
     "typebox": "*"
   },
   "dependencies": {
-    "ya-autocontext": "^0.19.1"
+    "ya-autocontext": "^0.13.0"
   },
   "allowScripts": {
     "better-sqlite3@11.10.0": true,

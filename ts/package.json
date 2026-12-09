@@ -1,6 +1,6 @@
 {
   "name": "ya-autocontext",
-  "version": "0.19.1",
+  "version": "0.13.0",
   "description": "autocontext — always-on agent evaluation harness (yet another fork)",
   "type": "module",
   "main": "dist/index.js",
